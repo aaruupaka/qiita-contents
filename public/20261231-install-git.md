@@ -2,7 +2,7 @@
 title: 20261231-install-git
 tags:
   - ''
-private: false
+private: true
 updated_at: ''
 id: null
 organization_url_name: null
