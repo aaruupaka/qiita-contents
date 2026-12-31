@@ -75,5 +75,6 @@ agreed_posting_campaign_term: false
 
 
 # 初回起動
+- VSCodeを起動します。
 	![](./../articles/20261231-02-install-vscode/images/20261231-02-12.png)
 
